@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>La Cueva del Gato — Restaurant Bar & Pizzería</title>
+  <link rel="icon" type="image/png" href="images/logo-lacueva.png" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700;900&family=Cinzel:wght@400;600;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+
+  <!-- Estilos -->
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/nav.css" />
+  <link rel="stylesheet" href="css/hero.css" />
+  <link rel="stylesheet" href="css/nosotros.css" />
+  <link rel="stylesheet" href="css/bar.css" />
+  <link rel="stylesheet" href="css/pizzeria.css" />
+  <link rel="stylesheet" href="css/contacto.css" />
+  <link rel="stylesheet" href="css/footer.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+
+  <!-- RUIDO DE FONDO (efecto visual) -->
+  <div class="noise-overlay" aria-hidden="true"></div>
+
+  <!-- ============================================================
+       NAVEGACIÓN
+  ============================================================ -->
+  <nav id="navbar">
+    <a href="#hero" class="nav-logo">La Cueva del Gato</a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#nosotros">Nosotros</a></li>
+      <li><a href="#bar">Bar</a></li>
+      <li><a href="#pizzeria">Pizzería</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+    <button class="nav-burger" id="navBurger" aria-label="Abrir menú">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ============================================================
+       HERO
+  ============================================================ -->
+  <section id="hero">
+    <div class="hero-diamond" aria-hidden="true"></div>
+
+    <p class="hero-eyebrow">Puruándiro, Michoacán</p>
+
+    <h1 class="hero-title">
+      La Cueva<br>
+      <span>del Gato</span>
+    </h1>
+
+    <p class="hero-subtitle">Restaurant Bar &amp; Pizzería</p>
+
+    <div class="hero-divider" aria-hidden="true">
+      <div class="hero-divider-diamond"></div>
+    </div>
+
+    <p class="hero-slogan">
+      "Donde el sabor y la buena vibra<br>se encuentran"
+    </p>
+
+    <div class="hero-ctas">
+      <a href="#pizzeria" class="btn-primary">Ver Menú</a>
+      <a href="#contacto" class="btn-secondary">Llámanos</a>
+    </div>
+
+    <div class="hero-scroll" aria-hidden="true">
+      <div class="scroll-line"></div>
+      <span>Descubrir</span>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       NOSOTROS
+  ============================================================ -->
+  <section id="nosotros">
+    <div class="section-inner">
+      <div class="nosotros-grid">
+
+        <!-- Texto -->
+        <div class="nosotros-text">
+          <p class="section-label reveal">Nuestra historia</p>
+          <h2 class="section-title reveal reveal-delay-1">Un lugar con <em>alma</em> y tradición</h2>
+          <p class="reveal reveal-delay-2">
+            La Cueva del Gato es uno de los bares más emblemáticos y antiguos de Puruándiro. Un espacio donde el buen ambiente familiar se mezcla con la pasión por la buena comida y las mejores bebidas.
+          </p>
+          <p class="reveal reveal-delay-3">
+            Somos bar y pizzería: dos experiencias en un solo lugar. Ya sea que vengas a disfrutar una cerveza fría con amigos, ver el partido en nuestra pantalla gigante, o llevarte unas pizzas hechas a mano con ingredientes de calidad — aquí siempre hay un lugar para ti.
+          </p>
+
+          <div class="nosotros-features">
+            <div class="feature-item reveal">
+              <div class="feature-icon">📺</div>
+              <div class="feature-text">
+                <strong>Pantalla gigante</strong>
+                <span>Para ver todos los partidos y eventos deportivos</span>
+              </div>
+            </div>
+            <div class="feature-item reveal reveal-delay-1">
+              <div class="feature-icon">🎵</div>
+              <div class="feature-text">
+                <strong>Tu música, tu ambiente</strong>
+                <span>Pide tu canción favorita mientras disfrutas</span>
+              </div>
+            </div>
+            <div class="feature-item reveal reveal-delay-2">
+              <div class="feature-icon">🍕</div>
+              <div class="feature-text">
+                <strong>Pizzas artesanales</strong>
+                <span>Hechas a mano, con ingredientes 100% frescos</span>
+              </div>
+            </div>
+            <div class="feature-item reveal reveal-delay-3">
+              <div class="feature-icon">🏠</div>
+              <div class="feature-text">
+                <strong>Servicio a domicilio</strong>
+                <span>Jueves a domingo, llevamos la pizza hasta tu puerta</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Imagen -->
+        <div class="nosotros-visual reveal">
+          <div class="visual-placeholder">
+            <img src="images/foto-lugar.jpg" alt="Interior de La Cueva del Gato" />
+          </div>
+          <div class="visual-accent" aria-hidden="true"></div>
+          <div class="visual-accent-2" aria-hidden="true"></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       BAR
+  ============================================================ -->
+  <section id="bar">
+    <div class="section-inner">
+      <div class="bar-content">
+
+        <!-- Texto + Horario -->
+        <div class="bar-intro">
+          <p class="section-label reveal">Ambiente & Bebidas</p>
+          <h2 class="section-title reveal reveal-delay-1">El <em>Bar</em></h2>
+          <p class="reveal reveal-delay-2">
+            Un ambiente acogedor y familiar donde los años de historia se sienten en cada rincón. Disfruta de tus bebidas favoritas, ve el partido de la semana en nuestra enorme pantalla y pide la canción que más te guste.
+          </p>
+          <p class="reveal reveal-delay-3">
+            Contamos con cerveza Corona clara y oscura, micheladas preparadas al momento, bebidas de autor y una amplia selección de licores como tequila, ron y whisky.
+          </p>
+
+          <div class="horario-card reveal reveal-delay-4">
+            <p class="horario-title">⏰ Horario de atención</p>
+            <div class="horario-row">
+              <span class="horario-day">Lunes — Sábado</span>
+              <span class="horario-time">12:00 pm — 11:00 pm</span>
+            </div>
+            <div class="horario-row">
+              <span class="horario-day">Domingo</span>
+              <span class="horario-time">12:00 pm — 6:00 pm</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tarjetas de bebidas -->
+        <div class="reveal reveal-delay-1">
+          <div class="bebidas-grid">
+            <div class="bebida-card">
+              <span class="bebida-emoji">🍺</span>
+              <p class="bebida-name">Corona Clara &amp; Oscura</p>
+              <p class="bebida-desc">La cerveza de siempre, fría y perfecta para cualquier ocasión.</p>
+            </div>
+            <div class="bebida-card">
+              <span class="bebida-emoji">🍹</span>
+              <p class="bebida-name">Micheladas</p>
+              <p class="bebida-desc">Preparadas al momento con el toque perfecto de sabor y picante.</p>
+            </div>
+            <div class="bebida-card">
+              <span class="bebida-emoji">🍋</span>
+              <p class="bebida-name">Bebidas preparadas</p>
+              <p class="bebida-desc">Limonadas, margaritas y más. Refrescantes y llenas de sabor.</p>
+            </div>
+            <div class="bebida-card">
+              <span class="bebida-emoji">🥃</span>
+              <p class="bebida-name">Licores</p>
+              <p class="bebida-desc">Tequila, ron, whisky y más. Para los que prefieren algo más fuerte.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       PIZZERÍA
+  ============================================================ -->
+  <section id="pizzeria">
+    <div class="section-inner">
+
+      <!-- Intro + Horario domicilio -->
+      <div class="pizzeria-header">
+        <div class="pizzeria-intro">
+          <p class="section-label reveal">Nuestras pizzas</p>
+          <h2 class="section-title reveal reveal-delay-1">La <em>Pizzería</em></h2>
+          <p class="reveal reveal-delay-2">
+            Pizzas hechas a mano con amor y los mejores ingredientes. Una de las pizzerías más queridas y con más historia en Puruándiro.
+          </p>
+          <p class="reveal reveal-delay-3">
+            Disponibles para comer en el bar o pedir a domicilio. También ofrecemos deliciosos rollos para complementar tu orden.
+          </p>
+        </div>
+
+        <div class="domicilio-card reveal reveal-delay-1">
+          <span class="domicilio-badge">🛵 Servicio a domicilio</span>
+          <p class="horario-title">Horario de entrega</p>
+          <div class="horario-row">
+            <span class="horario-day">Jueves — Domingo</span>
+            <span class="horario-time">1:00 pm — 6:00 pm</span>
+          </div>
+          <p class="domicilio-note">¡Llevamos el sabor de La Cueva del Gato hasta tu casa!</p>
+        </div>
+      </div>
+
+      <!-- Precios de pizza -->
+      <div class="precios-section reveal">
+        <p class="precios-title">Precios de pizza</p>
+        <div class="precios-grid">
+          <div class="precio-item">
+            <p class="precio-size">Mediana</p>
+            <p class="precio-price"><sup>$</sup>150</p>
+          </div>
+          <div class="precio-item">
+            <p class="precio-size">Grande</p>
+            <p class="precio-price"><sup>$</sup>180</p>
+          </div>
+          <div class="precio-item">
+            <p class="precio-size">Familiar</p>
+            <p class="precio-price"><sup>$</sup>210</p>
+          </div>
+          <div class="precio-item">
+            <p class="precio-size">Jumbo</p>
+            <p class="precio-price"><sup>$</sup>220</p>
+          </div>
+          <div class="precio-item">
+            <p class="precio-size">Extra Grande</p>
+            <p class="precio-price"><sup>$</sup>230</p>
+          </div>
+        </div>
+
+        <!-- Rollos -->
+        <div class="rollos-grid">
+          <div class="rollo-item">
+            <span class="rollo-name">🥐 Rollo Chico*</span>
+            <span class="rollo-price">$100</span>
+          </div>
+          <div class="rollo-item">
+            <span class="rollo-name">🥐 Rollo Grande</span>
+            <span class="rollo-price">$150</span>
+          </div>
+          <p class="rollo-note">*El Rollo Chico únicamente se vende acompañado de una pizza, un rollo grande, o comprando 2 rollos chicos.</p>
+        </div>
+      </div>
+
+      <!-- Combinaciones -->
+      <div class="combinaciones-section">
+        <p class="precios-title reveal">Nuestras combinaciones</p>
+        <div class="combos-grid">
+          <div class="combo-card reveal">
+            <h3 class="combo-name">Hawaiana</h3>
+            <p class="combo-ingredients">Jamón, Salchicha, Piña y Pimiento</p>
+          </div>
+          <div class="combo-card reveal reveal-delay-1">
+            <h3 class="combo-name">Suprema</h3>
+            <p class="combo-ingredients">Jamón, Salchicha, Tocino, Piña y Pimiento</p>
+          </div>
+          <div class="combo-card reveal reveal-delay-2">
+            <h3 class="combo-name">Italiana</h3>
+            <p class="combo-ingredients">Jamón, Champiñón y Peperoni</p>
+          </div>
+          <div class="combo-card reveal reveal-delay-3">
+            <h3 class="combo-name">Especial</h3>
+            <p class="combo-ingredients">Jamón, Salchicha, Champiñón, Peperoni y Pimiento</p>
+          </div>
+          <div class="combo-card reveal">
+            <h3 class="combo-name">Cubana</h3>
+            <p class="combo-ingredients">Jamón, Champiñón, Tocino, Piña y Queso Amarillo</p>
+          </div>
+          <div class="combo-card reveal reveal-delay-1">
+            <h3 class="combo-name">Delicia</h3>
+            <p class="combo-ingredients">Jamón, Champiñón, Piña, Tocino, Peperoni y Pimiento</p>
+          </div>
+          <div class="combo-card reveal reveal-delay-2">
+            <h3 class="combo-name">Suiza</h3>
+            <p class="combo-ingredients">Jamón, Salchicha, Tocino y Queso Amarillo</p>
+          </div>
+          <div class="combo-card reveal reveal-delay-3">
+            <h3 class="combo-name">Mexicana</h3>
+            <p class="combo-ingredients">Jamón, Tocino, Chorizo, Jitomate, Cebolla y Chile Jalapeño</p>
+          </div>
+        </div>
+
+        <!-- Banner fines de semana -->
+        <div class="weekend-banner reveal">
+          <div>
+            <p class="weekend-label">Solo fines de semana</p>
+            <h3 class="weekend-title">Ingredientes especiales</h3>
+          </div>
+          <div class="weekend-items">
+            <div class="weekend-item">
+              <p class="weekend-item-name">🥩 Carne al Pastor</p>
+              <p class="weekend-item-price">+$10</p>
+            </div>
+            <div class="weekend-item">
+              <p class="weekend-item-name">🔥 Parrillada</p>
+              <p class="weekend-item-price">+$10</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CONTACTO
+  ============================================================ -->
+  <section id="contacto">
+    <div class="section-inner">
+      <p class="section-label reveal">Encuéntranos</p>
+      <h2 class="section-title reveal reveal-delay-1">Contacto &amp; <em>Ubicación</em></h2>
+
+      <div class="contacto-grid">
+
+        <!-- Info de contacto -->
+        <div class="contacto-info">
+          <div class="contact-item reveal">
+            <div class="contact-icon">📞</div>
+            <div>
+              <p class="contact-label">Teléfono</p>
+              <p class="contact-value">
+                <a href="tel:4383830325">(438) 383-0325</a>
+              </p>
+            </div>
+          </div>
+          <div class="contact-item reveal reveal-delay-1">
+            <div class="contact-icon">📘</div>
+            <div>
+              <p class="contact-label">Facebook</p>
+              <p class="contact-value">
+                <a href="https://www.facebook.com/LaCuevaRestaurantBar" target="_blank" rel="noopener">
+                  La Cueva del Gato (Bar-Pizzeria) 
+                </a>
+              </p>
+            </div>
+          </div>
+          <div class="contact-item reveal reveal-delay-2">
+            <div class="contact-icon">📍</div>
+            <div>
+              <p class="contact-label">Ubicación</p>
+              <p class="contact-value">Priv. Manuel Villalongín, Puruándiro</p>
+            </div>
+          </div>
+          <div class="contact-item reveal reveal-delay-3">
+            <div class="contact-icon">🕐</div>
+            <div>
+              <p class="contact-label">Horario Bar</p>
+              <p class="contact-value">Lun–Sáb: 12pm – 11pm<br>Dom: 12pm – 6pm</p>
+            </div>
+          </div>
+          <div class="contact-item reveal reveal-delay-4">
+            <div class="contact-icon">🛵</div>
+            <div>
+              <p class="contact-label">Domicilio Pizzería</p>
+              <p class="contact-value">Jue–Dom: 1pm – 6pm</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Mapa -->
+        <div class="mapa-wrapper reveal reveal-delay-2">
+          <div class="mapa-container">
+            <!--
+              MAPA: coordenadas de La Cueva del Gato
+              Latitud: 20.091194309323228
+              Longitud: -101.51624531029617
+            -->
+            <iframe
+              src="https://www.google.com/maps?q=20.091194309323228,-101.51624531029617&z=16&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              title="Ubicación La Cueva del Gato"
+            ></iframe>
+          </div>
+          <div class="mapa-overlay">
+            <p class="mapa-city">La Cueva del Gato</p>
+            <p class="mapa-address">Centro, Puruándiro, Michoacán</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer>
+    <img src="images/logo-lacueva.png" alt="Logo La Cueva del Gato" class="footer-logo-img" />
+    <p class="footer-tagline">"Donde el sabor y la buena vibra se encuentran"</p>
+    <div class="footer-divider" aria-hidden="true">
+      <div class="footer-divider-dot"></div>
+    </div>
+    <p class="footer-copy">Restaurant Bar &amp; Pizzería · Puruándiro, Michoacán · (438) 383-0325</p>
+    <p class="footer-credit">
+      Desarrollado por 🐧 <a href="https://pingueb.com.mx" target="_blank" rel="noopener">Pingüeb</a>
+    </p>
+  </footer>
+
+  <!-- JavaScript -->
+  <script src="js/main.js"></script>
+
+</body>
+</html>
