@@ -1,0 +1,284 @@
+/*
+  pizzeria.css
+  ─────────────────────────────────────────────────────────────
+  Estilos de la sección "La Pizzería".
+  Incluye: intro, horario de domicilio, precios, rollos,
+           combinaciones y banner de fines de semana.
+*/
+
+#pizzeria {
+  background: var(--negro-mid);
+}
+
+#pizzeria::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(to right, transparent, rgba(212,160,23,0.3), transparent);
+}
+
+/* Emoji decorativo de fondo */
+#pizzeria::after {
+  content: '🍕';
+  position: absolute;
+  left: -1rem;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 12rem;
+  opacity: 0.03;
+  pointer-events: none;
+}
+
+/* ── Header: intro + tarjeta de domicilio ── */
+.pizzeria-header {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: start;
+  margin-bottom: 4rem;
+}
+
+.pizzeria-intro p {
+  font-size: 1.05rem;
+  line-height: 1.9;
+  color: var(--gris);
+  margin-bottom: 1.5rem;
+}
+
+/* Tarjeta de horario de domicilio */
+.domicilio-card {
+  background: linear-gradient(135deg, rgba(139,26,26,0.3), rgba(92,14,14,0.2));
+  border: 1px solid rgba(139,26,26,0.4);
+  padding: 2rem;
+  clip-path: polygon(0 0, calc(100% - 16px) 0, 100% 16px, 100% 100%, 16px 100%, 0 calc(100% - 16px));
+}
+.domicilio-card .horario-title { color: var(--rojo-claro); }
+
+.domicilio-badge {
+  display: inline-block;
+  background: var(--rojo);
+  color: var(--blanco);
+  font-family: var(--font-heading);
+  font-size: 0.65rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  padding: 0.3rem 0.8rem;
+  margin-bottom: 1rem;
+}
+
+.domicilio-note {
+  font-size: 0.82rem;
+  color: var(--gris-dark);
+  margin-top: 1rem;
+  font-style: italic;
+}
+
+/* ── Sección de precios ── */
+.precios-section {
+  margin-bottom: 4rem;
+}
+
+.precios-title {
+  font-family: var(--font-heading);
+  font-size: 0.7rem;
+  letter-spacing: 0.35em;
+  text-transform: uppercase;
+  color: var(--dorado);
+  margin-bottom: 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+.precios-title::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: rgba(212,160,23,0.2);
+}
+
+/* Grid de tamaños de pizza */
+.precios-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 1px;
+  background: rgba(255,255,255,0.05);
+}
+
+.precio-item {
+  background: var(--negro);
+  padding: 1.5rem 1.2rem;
+  text-align: center;
+  transition: background var(--transition);
+  border-bottom: 2px solid transparent;
+}
+.precio-item:hover {
+  background: var(--negro-soft);
+  border-bottom-color: var(--rojo);
+}
+
+.precio-size {
+  font-family: var(--font-heading);
+  font-size: 0.75rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--gris);
+  margin-bottom: 0.6rem;
+}
+
+.precio-price {
+  font-family: var(--font-display);
+  font-size: 1.8rem;
+  color: var(--dorado);
+  font-weight: 700;
+}
+.precio-price sup {
+  font-size: 0.9rem;
+  vertical-align: super;
+  color: var(--dorado-claro);
+}
+
+/* ── Rollos ── */
+.rollos-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1px;
+  background: rgba(255,255,255,0.05);
+  margin-top: 1px;
+}
+
+.rollo-item {
+  background: var(--negro);
+  padding: 1.2rem 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: background var(--transition);
+}
+.rollo-item:hover { background: var(--negro-soft); }
+
+.rollo-name {
+  font-family: var(--font-heading);
+  font-size: 0.85rem;
+  letter-spacing: 0.1em;
+  color: var(--blanco);
+}
+.rollo-price {
+  font-family: var(--font-heading);
+  font-size: 1rem;
+  color: var(--dorado);
+}
+
+.rollo-note {
+  grid-column: 1 / -1;
+  background: rgba(212,160,23,0.05);
+  padding: 1rem 1.5rem;
+  font-size: 0.8rem;
+  color: var(--gris-dark);
+  font-style: italic;
+  border-top: 1px solid rgba(212,160,23,0.1);
+}
+
+/* ── Combinaciones ── */
+.combinaciones-section {
+  margin-top: 4rem;
+}
+
+.combos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+.combo-card {
+  background: var(--negro);
+  border: 1px solid rgba(255,255,255,0.06);
+  padding: 1.8rem;
+  position: relative;
+  overflow: hidden;
+  transition: border-color var(--transition), transform var(--transition);
+}
+
+/* Línea de acento en la parte superior */
+.combo-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(to right, var(--rojo), var(--dorado));
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform var(--transition);
+}
+.combo-card:hover {
+  border-color: rgba(212,160,23,0.2);
+  transform: translateY(-4px);
+}
+.combo-card:hover::before { transform: scaleX(1); }
+
+.combo-name {
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  color: var(--dorado);
+  margin-bottom: 0.8rem;
+}
+.combo-ingredients {
+  font-size: 0.85rem;
+  color: var(--gris);
+  line-height: 1.6;
+}
+
+/* ── Banner de fines de semana ── */
+.weekend-banner {
+  margin-top: 3rem;
+  background: linear-gradient(135deg, var(--rojo-deep), var(--rojo));
+  border: 1px solid rgba(212,160,23,0.2);
+  padding: 2rem 2.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  clip-path: polygon(0 0, calc(100% - 20px) 0, 100% 20px, 100% 100%, 20px 100%, 0 calc(100% - 20px));
+  flex-wrap: wrap;
+}
+
+.weekend-label {
+  font-family: var(--font-heading);
+  font-size: 0.65rem;
+  letter-spacing: 0.4em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.6);
+  margin-bottom: 0.5rem;
+}
+.weekend-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.2rem, 3vw, 1.8rem);
+  color: var(--blanco);
+}
+
+.weekend-items {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.weekend-item {
+  text-align: center;
+}
+.weekend-item-name {
+  font-family: var(--font-heading);
+  font-size: 0.85rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--blanco);
+}
+.weekend-item-price {
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  color: var(--dorado-claro);
+}
